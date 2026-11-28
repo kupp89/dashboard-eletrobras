@@ -329,7 +329,8 @@ function v32InitFilters(){
  $('focusIndicator').addEventListener('change',()=>{if(DATA)v32RenderFocus();});
  $('corrSample').addEventListener('change',v32RenderHeatmaps);
  $('periodMetric').addEventListener('change',v32RenderPeriod);
- $('regressionVariable').addEventListener('change',v32RenderRegression);\n $('boxplotMetric').addEventListener('change',v33RenderBoxplot);
+ $('regressionVariable').addEventListener('change',v32RenderRegression);
+ $('boxplotMetric').addEventListener('change',v33RenderBoxplot);
 }
 function v32RenderFocus(){
  if(!DATA)return;
