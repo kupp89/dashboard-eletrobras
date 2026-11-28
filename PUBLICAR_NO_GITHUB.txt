@@ -1,0 +1,16 @@
+PUBLICAR NO GITHUB PAGES — PASSO A PASSO
+
+1) Extraia o ZIP no computador.
+2) Gere o JSON real pelo notebook/Colab com exportar_dados_dashboard_eletrobras.py.
+3) Coloque dashboard_eletrobras_dados_2017_2025.json dentro da pasta data/.
+4) Crie um repositório no GitHub e envie o conteúdo extraído para a raiz. Não envie apenas o ZIP.
+5) No repositório, abra Settings > Pages.
+6) Em Build and deployment, escolha Deploy from a branch.
+7) Selecione main e /(root); clique Save.
+8) Abra o endereço mostrado em Settings > Pages.
+
+ATUALIZAR DADOS
+Gere outro JSON no Colab e substitua data/dashboard_eletrobras_dados_2017_2025.json. Faça commit/push.
+
+IMPORTANTE
+Sem o JSON em data/, a página abre, mas os gráficos não mostram dados. O JSON não está incluído porque deve ser criado a partir das suas bases reais. Tudo que for publicado no GitHub Pages fica acessível publicamente. Revise o JSON antes de enviar.

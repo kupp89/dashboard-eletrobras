@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projeto Eletrobras | Dashboard 2017–2025 — GitHub Pages v31</title>
+<style>
+:root{--bg:#f3f6f8;--navy:#10283f;--navy2:#1e4960;--green:#24815f;--green-soft:#e3f2eb;--ink:#17283a;--muted:#657789;--line:#e1e8ed;--white:#fff;--orange:#c98235;--red:#b95353;--blue:#4679a6;--shadow:0 8px 24px rgba(16,40,63,.065)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,Segoe UI,Arial,sans-serif}
+header{background:linear-gradient(115deg,#10283f,#1e4960);color:#fff;padding:26px max(22px,calc((100vw - 1440px)/2));position:relative;overflow:hidden}header:after{content:"";position:absolute;width:380px;height:380px;border:1px solid rgba(255,255,255,.10);border-radius:50%;right:7%;top:-270px;box-shadow:0 0 0 38px rgba(255,255,255,.025),0 0 0 82px rgba(255,255,255,.018)}.topline,.hero-bottom{display:flex;align-items:center;justify-content:space-between;gap:18px;position:relative;z-index:1}.brand{display:flex;align-items:center;gap:13px}.mark{width:43px;height:43px;border:1px solid rgba(255,255,255,.45);border-radius:12px;display:grid;place-items:center;color:#a4e2c5;font-size:23px;font-weight:800}.eyebrow{font-size:10px;letter-spacing:1.7px;text-transform:uppercase;color:#a9c2d2;font-weight:750}h1{font-size:clamp(24px,3vw,35px);margin:5px 0 0;letter-spacing:-.7px}.headmeta{font-size:11px;line-height:1.65;color:#c7d4dc;text-align:right}.hero-bottom{align-items:flex-end;margin-top:23px}.hero-bottom p{margin:0;color:#c9d8e0;font-size:13px;max-width:790px;line-height:1.55}.status{display:inline-flex;align-items:center;gap:7px;border:1px solid rgba(164,226,197,.35);color:#c2ebd5;border-radius:30px;padding:7px 11px;font-size:11px;white-space:nowrap}.dot{width:7px;height:7px;background:#70d5a2;border-radius:50%}
+main{max-width:1480px;margin:0 auto;padding:22px}.loader{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;align-items:center;justify-content:space-between;gap:15px;box-shadow:var(--shadow);margin-bottom:17px;flex-wrap:wrap}.loader-left{display:flex;align-items:center;gap:12px;min-width:260px}.load-icon{height:37px;width:37px;border-radius:10px;background:#e8f1f5;color:var(--navy2);display:grid;place-items:center;font-size:18px}.loader strong{font-size:13px}.loader small{display:block;color:var(--muted);margin-top:3px;font-size:11px}.loader-actions{display:flex;align-items:center;gap:9px;flex-wrap:wrap}.filebtn{display:inline-flex;align-items:center;gap:8px;background:var(--navy);color:white;border-radius:8px;padding:10px 13px;font-size:12px;font-weight:700;cursor:pointer}.filebtn input{display:none}.status-text{font-size:11px;color:var(--muted);max-width:300px}.tabs{display:flex;gap:7px;flex-wrap:wrap;margin:0 0 18px}.tab{border:1px solid var(--line);background:#fff;color:#506274;padding:10px 14px;border-radius:8px;font-weight:700;font-size:12px;cursor:pointer}.tab.active,.tab:hover{background:var(--navy);border-color:var(--navy);color:white}.section{display:none}.section.active{display:block}.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin:4px 0 14px}.section-head h2{font-size:19px;margin:0;color:var(--navy)}.section-head p{font-size:12px;color:var(--muted);margin:5px 0 0;line-height:1.45}.grid{display:grid;gap:14px}.kpis{grid-template-columns:repeat(4,minmax(0,1fr));margin-bottom:15px}.card{background:var(--white);border:1px solid #e8edf1;border-radius:12px;box-shadow:var(--shadow);padding:16px;min-width:0}.kpi-label{font-size:10px;color:var(--muted);font-weight:750;letter-spacing:.35px;text-transform:uppercase}.kpi-value{font-size:clamp(22px,2.4vw,29px);font-weight:780;color:var(--navy);margin:8px 0 4px;letter-spacing:-.7px}.kpi-foot{font-size:10px;color:#80909e;line-height:1.4}.kpi-accent{float:right;color:var(--green);font-size:17px;background:var(--green-soft);width:30px;height:30px;border-radius:9px;display:grid;place-items:center}.two{grid-template-columns:1.1fr .9fr}.three{grid-template-columns:repeat(3,1fr)}.chart-card{background:#fff;border:1px solid #e8edf1;border-radius:12px;box-shadow:var(--shadow);padding:16px;margin-bottom:14px;min-width:0}.chart-title{font-size:13px;font-weight:750;color:var(--navy);margin:0 0 4px}.chart-sub{font-size:10px;color:var(--muted);margin:0 0 10px;line-height:1.4}.chart-wrap{height:295px;position:relative;overflow:hidden}.chart-wrap svg{width:100%;height:100%;display:block}.empty{height:100%;display:grid;place-items:center;color:#83919d;font-size:12px;text-align:center;border:1px dashed #d7e0e6;border-radius:8px;padding:20px}.table-wrap{overflow:auto;max-height:420px}table{border-collapse:collapse;width:100%;font-size:11px;white-space:nowrap}th{text-align:left;color:#758594;font-size:9px;text-transform:uppercase;letter-spacing:.55px;padding:10px 9px;border-bottom:1px solid var(--line);position:sticky;top:0;background:#fbfcfd;z-index:1}td{padding:10px 9px;border-bottom:1px solid #eff2f5;color:#344657}tbody tr:hover{background:#f7fafb}.note{border-left:3px solid var(--orange);padding:11px 13px;background:#fffaf3;border-radius:0 8px 8px 0;color:#6e5a42;font-size:11px;line-height:1.55;margin:10px 0 14px}.info{border-left:3px solid var(--blue);padding:11px 13px;background:#f3f8fc;border-radius:0 8px 8px 0;color:#486078;font-size:11px;line-height:1.55;margin:10px 0 14px}.muted{color:var(--muted)}.badge{font-size:9px;padding:4px 7px;border-radius:20px;background:#edf4f0;color:#34745a;font-weight:750;display:inline-block}.legend{display:flex;gap:12px;flex-wrap:wrap;font-size:10px;color:var(--muted);margin-top:7px}.legend span{display:inline-flex;align-items:center;gap:5px}.swatch{width:17px;height:3px;border-radius:2px;display:inline-block}.two-tables{display:grid;grid-template-columns:1fr 1fr;gap:14px}.footer{color:#81909d;text-align:center;font-size:10px;padding:18px 0 4px;line-height:1.6}.empty-state{padding:28px;background:#fff;border:1px dashed #cbd7df;border-radius:12px;text-align:center;color:var(--muted);line-height:1.6;font-size:12px}.small{font-size:10px;color:var(--muted)}
+@media(max-width:950px){.kpis{grid-template-columns:repeat(2,1fr)}.two,.three,.two-tables{grid-template-columns:1fr}.headmeta{display:none}}@media(max-width:560px){main{padding:13px}.kpis{grid-template-columns:1fr 1fr}.card{padding:13px}.chart-card{padding:12px}.chart-wrap{height:245px}.hero-bottom{align-items:flex-start;flex-direction:column}}
+</style>
+</head>
+<body>
+<header>
+  <div class="topline"><div class="brand"><div class="mark">E</div><div><div class="eyebrow">Projeto A3 · análise de dados e Big Data · GitHub Pages v31</div><h1>Energia elétrica e consumidor</h1></div></div><div class="headmeta">Painel analítico nacional<br>Jan/2017 — Dez/2025</div></div>
+  <div class="hero-bottom"><p>Tarifas homologadas, inflação, consumo residencial e continuidade do fornecimento. A visualização respeita a cobertura efetiva de cada fonte e as diferenças de metodologia entre séries.</p><span class="status" id="headerStatus"><span class="dot" style="background:#d4a65c"></span>Aguardando dados reais</span></div>
+</header>
+<main>
+  <div class="loader">
+    <div class="loader-left"><div class="load-icon">↥</div><div><strong>Dados reais do projeto</strong><small>No GitHub Pages, o painel procura automaticamente o JSON na pasta data/.</small></div></div>
+    <div class="loader-actions"><label class="filebtn">Selecionar JSON de dados<input id="jsonFile" type="file" accept=".json,application/json"></label><span class="status-text" id="loadStatus">Tentando localizar data/dashboard_eletrobras_dados_2017_2025.json…</span></div>
+    <div class="info" style="flex-basis:100%;margin:2px 0 0"><b>Publicação no GitHub:</b> gere o JSON pelo exportador do Colab e envie-o para a pasta <code>data/</code> do repositório com o nome <code>dashboard_eletrobras_dados_2017_2025.json</code>. O site tentará carregá-lo automaticamente. Para testar localmente, use “Selecionar JSON de dados”.</div>
+  </div>
+  <nav class="tabs" aria-label="Seções do dashboard">
+    <button class="tab active" data-tab="overview">Visão geral</button><button class="tab" data-tab="tariffs">Tarifas</button><button class="tab" data-tab="prices">Preços e IPCA</button><button class="tab" data-tab="consumption">Consumo EPE</button><button class="tab" data-tab="continuity">DEC / FEC</button><button class="tab" data-tab="analysis">Robustez e correlações</button><button class="tab" data-tab="coverage">Cobertura e método</button>
+  </nav>
+
+  <section id="overview" class="section active">
+    <div class="section-head"><div><h2>Visão geral</h2><p>Resumo dos indicadores observados entre 2017 e 2025. As métricas são calculadas após o carregamento do arquivo real.</p></div><span class="badge" id="periodBadge">108 meses no calendário</span></div>
+    <div id="overviewEmpty" class="empty-state"><b>O dashboard ainda não recebeu a base de dados.</b><br>Isso não é erro dos gráficos: o HTML é a interface e os dados reais ficam no seu Google Drive.<br><br>1. Execute o notebook v28 até a célula 76.<br>2. Rode o exportador v30 no mesmo Colab.<br>3. Selecione aqui o JSON baixado pelo Colab.<br><br>Depois do carregamento, os indicadores, gráficos e tabelas serão preenchidos automaticamente.</div>
+    <div id="kpis" class="grid kpis" hidden></div>
+    <div class="grid two">
+      <div class="chart-card"><h3 class="chart-title">Tarifa residencial — nominal e real</h3><p class="chart-sub">Média entre distribuidoras. Tarifa homologada não equivale à conta final.</p><div id="overviewTariff" class="chart-wrap"></div></div>
+      <div class="chart-card"><h3 class="chart-title">Consumo residencial EPE</h3><p class="chart-sub">Série nacional conforme a geografia e o tipo de consumidor validados no ETL.</p><div id="overviewEpe" class="chart-wrap"></div></div>
+    </div>
+    <div class="chart-card"><h3 class="chart-title">Cobertura mensal das principais variáveis</h3><p class="chart-sub">Contagem sobre observações efetivamente disponíveis, não sobre a grade do calendário.</p><div id="overviewCoverage" class="table-wrap"></div></div>
+  </section>
+
+  <section id="tariffs" class="section">
+    <div class="section-head"><div><h2>Tarifas homologadas</h2><p>Componentes TUSD e TE, total nominal e total real, com acompanhamento mensal e anual.</p></div></div>
+    <div class="grid two"><div class="chart-card"><h3 class="chart-title">Tarifa total nominal e real</h3><p class="chart-sub">R$/MWh; preços reais na base média de 2020.</p><div id="tariffTrend" class="chart-wrap"></div></div><div class="chart-card"><h3 class="chart-title">TUSD e TE — série mensal</h3><p class="chart-sub">Médias entre distribuidoras com cobertura em cada mês.</p><div id="tariffComponents" class="chart-wrap"></div></div></div>
+    <div class="chart-card"><h3 class="chart-title">Tarifas anuais</h3><p class="chart-sub">Tabela gerada a partir da base anual corrigida do notebook.</p><div id="annualTariffs" class="table-wrap"></div></div>
+  </section>
+
+  <section id="prices" class="section">
+    <div class="section-head"><div><h2>Preços e inflação</h2><p>Distinção entre variação mensal do IPCA e índice de preço acumulado com base dezembro/2019 = 100.</p></div></div>
+    <div class="grid two"><div class="chart-card"><h3 class="chart-title">Variação mensal da energia elétrica residencial</h3><p class="chart-sub">Variação percentual divulgada pelo IPCA; não é nível de preço.</p><div id="energyInflation" class="chart-wrap"></div></div><div class="chart-card"><h3 class="chart-title">Índices de preço</h3><p class="chart-sub">Energia elétrica residencial e IPCA geral, base dezembro/2019 = 100.</p><div id="priceIndices" class="chart-wrap"></div></div></div>
+  </section>
+
+  <section id="consumption" class="section">
+    <div class="section-head"><div><h2>Consumo residencial — EPE</h2><p>Consumo físico mensal e, quando disponível, número de unidades consumidoras e razão agregada MWh por unidade.</p></div></div>
+    <div class="info">A série é identificada como Cativo ou Total conforme o campo `EPE_TipoConsumidor_integrado` e a validação geográfica realizada no notebook. A série Cativo não representa automaticamente todo o mercado residencial Cativo + Livre.</div>
+    <div class="grid two"><div class="chart-card"><h3 class="chart-title">Consumo residencial mensal</h3><p class="chart-sub">MWh por mês; lacunas da fonte permanecem sem preenchimento.</p><div id="epeConsumption" class="chart-wrap"></div></div><div class="chart-card"><h3 class="chart-title">Consumo médio por unidade consumidora</h3><p class="chart-sub">Razão entre totais agregados de consumo e unidades; não representa uma residência típica.</p><div id="epePerUnit" class="chart-wrap"></div></div></div>
+  </section>
+
+  <section id="continuity" class="section">
+    <div class="section-head"><div><h2>Continuidade do fornecimento</h2><p>DEC e FEC apresentados separadamente e sem conectar metodologias diferentes.</p></div></div>
+    <div class="note"><b>Ressalva metodológica:</b> 2017–2019 é uma média simples histórica sem ponderação por NumCon. 2020–2025 é o painel fixo ponderado por NumCon. Os segmentos não devem ser interpretados como uma série homogênea contínua. DEC/FEC são indicadores de distribuição; não medem diretamente a operação de geração e transmissão da Eletrobras.</div>
+    <div class="grid two"><div class="chart-card"><h3 class="chart-title">DEC mensal</h3><p class="chart-sub">Duração equivalente de interrupções, em horas por unidade consumidora (conforme definição da fonte).</p><div id="decChart" class="chart-wrap"></div></div><div class="chart-card"><h3 class="chart-title">FEC mensal</h3><p class="chart-sub">Frequência equivalente de interrupções (conforme definição da fonte).</p><div id="fecChart" class="chart-wrap"></div></div></div>
+    <div class="chart-card"><h3 class="chart-title">Cobertura anual DEC/FEC</h3><div id="decfecCoverage" class="table-wrap"></div></div>
+  </section>
+
+  <section id="analysis" class="section">
+    <div class="section-head"><div><h2>Robustez, comparação e correlações</h2><p>Resultados estatísticos exportados pelo notebook, com N e especificação quando disponíveis.</p></div></div>
+    <div class="chart-card"><h3 class="chart-title">Estatística descritiva por fase</h3><div id="periodStats" class="table-wrap"></div></div>
+    <div class="grid two"><div class="chart-card"><h3 class="chart-title">Regressão segmentada — HAC/Newey–West</h3><p class="chart-sub">Mudanças de nível e inclinação após 2022/2023; interpretação associativa.</p><div id="hacTable" class="table-wrap"></div></div><div class="chart-card"><h3 class="chart-title">Sensibilidade das defasagens HAC</h3><div id="hacSensitivity" class="table-wrap"></div></div></div>
+    <div class="two-tables"><div class="chart-card"><h3 class="chart-title">Correlações em níveis</h3><div id="corrLevels" class="table-wrap"></div></div><div class="chart-card"><h3 class="chart-title">Correlações em primeiras diferenças</h3><div id="corrDiff" class="table-wrap"></div></div></div>
+    <div class="chart-card"><h3 class="chart-title">Correlações interanuais (YoY)</h3><div id="corrYoy" class="table-wrap"></div></div>
+  </section>
+
+  <section id="coverage" class="section">
+    <div class="section-head"><div><h2>Cobertura, fontes e metodologia</h2><p>Registro da presença das observações e das ressalvas necessárias para interpretação.</p></div></div>
+    <div class="chart-card"><h3 class="chart-title">Cobertura por variável</h3><div id="coverageTable" class="table-wrap"></div></div>
+    <div class="chart-card"><h3 class="chart-title">Diagnóstico geográfico EPE</h3><div id="epeValidation" class="table-wrap"></div></div>
+    <div class="chart-card"><h3 class="chart-title">Notas metodológicas</h3><div id="methodNotes" class="small" style="line-height:1.8"></div></div>
+  </section>
+  <div class="footer">Projeto A3 · Análise de Dados e Big Data · 2017–2025<br>Hospedagem estática compatível com GitHub Pages · os dados são carregados de data/dashboard_eletrobras_dados_2017_2025.json.<br>As análises são descritivas e associativas; não identificam, isoladamente, efeito causal da privatização.</div>
+</main>
+<script>
+const $=id=>document.getElementById(id); let DATA=null;
+const fmt=(v,d=2)=>{if(v===null||v===undefined||v===''||!Number.isFinite(Number(v)))return '—';return Number(v).toLocaleString('pt-BR',{minimumFractionDigits:d,maximumFractionDigits:d})};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const tableRows=(key)=>DATA?.tables?.[key]?.rows||[];
+const monthly=()=>tableRows('monthly');
+function valueFor(row,col){const v=row?.[col];return v===null||v===undefined||v===''?null:(Number.isFinite(Number(v))?Number(v):null)}
+function dateFor(row){return new Date(row.Data_ref||row.AnoMes||row.Data||row.data)}
+function seriesFromMonthly(col,label,color,rows=monthly()){return {label,color,points:rows.map(r=>({date:dateFor(r),value:valueFor(r,col)})).filter(p=>!isNaN(p.date.getTime()))}}
+function svgChart(id,series,unit=''){const host=$(id); if(!host)return; const all=series.flatMap(s=>s.points.filter(p=>p.value!==null&&Number.isFinite(p.value))); if(!all.length){host.innerHTML='<div class="empty">Não há observações válidas para esta variável no arquivo carregado.</div>';return;}
+ const W=850,H=300,L=66,R=20,T=18,B=44,plotW=W-L-R,plotH=H-T-B; const min=Math.min(...all.map(p=>p.value)),max=Math.max(...all.map(p=>p.value)); let lo=min,hi=max; if(lo===hi){lo-=Math.abs(lo||1)*.1;hi+=Math.abs(hi||1)*.1;} else {const pad=(hi-lo)*.1;lo-=pad;hi+=pad;}
+ const t0=new Date('2017-01-01T00:00:00').getTime(),t1=new Date('2026-01-01T00:00:00').getTime(); const x=d=>L+(d.getTime()-t0)/(t1-t0)*plotW; const y=v=>T+(hi-v)/(hi-lo)*plotH;
+ let out=[`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Gráfico de série temporal">`];
+ // Destaque do ano de transição.
+ out.push(`<rect x="${x(new Date('2022-01-01'))}" y="${T}" width="${x(new Date('2023-01-01'))-x(new Date('2022-01-01'))}" height="${plotH}" fill="#8b98a4" opacity=".14"/>`);
+ for(let i=0;i<=4;i++){const v=lo+(hi-lo)*i/4, yy=y(v);out.push(`<line x1="${L}" y1="${yy}" x2="${W-R}" y2="${yy}" stroke="#e7edf1"/><text x="${L-9}" y="${yy+4}" text-anchor="end" font-size="10" fill="#7b8b99">${fmt(v,1)}</text>`)}
+ for(let yr=2017;yr<=2025;yr++){const xx=x(new Date(`${yr}-01-01`));out.push(`<line x1="${xx}" y1="${T}" x2="${xx}" y2="${T+plotH}" stroke="#f0f3f5"/><text x="${xx}" y="${H-17}" text-anchor="middle" font-size="10" fill="#718291">${yr}</text>`)}
+ out.push(`<line x1="${x(new Date('2022-01-01'))}" y1="${T}" x2="${x(new Date('2022-01-01'))}" y2="${T+plotH}" stroke="#667684" stroke-dasharray="5 4"/><line x1="${x(new Date('2023-01-01'))}" y1="${T}" x2="${x(new Date('2023-01-01'))}" y2="${T+plotH}" stroke="#667684" stroke-dasharray="2 4"/>`);
+ series.forEach(s=>{let seg=[];const flush=()=>{if(seg.length){const d=seg.map((p,i)=>(i?'L':'M')+x(p.date).toFixed(1)+','+y(p.value).toFixed(1)).join(' ');out.push(`<path d="${d}" fill="none" stroke="${s.color}" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>`);if(seg.length===1){const p=seg[0];out.push(`<circle cx="${x(p.date)}" cy="${y(p.value)}" r="3.2" fill="${s.color}"/>`);}}seg=[]}; s.points.forEach(p=>{if(p.value===null){flush()}else seg.push(p)});flush();});
+ out.push(`<text x="${L}" y="12" font-size="9" fill="#8a98a5">${esc(unit)}</text></svg>`);
+ host.innerHTML=out.join('')+`<div class="legend">${series.map(s=>`<span><i class="swatch" style="background:${s.color}"></i>${esc(s.label)}</span>`).join('')}<span><i class="swatch" style="background:#8b98a4;opacity:.5"></i>2022: transição</span></div>`;
+}
+function renderTable(id,rows,columns,labels={}){const el=$(id);if(!el)return;if(!rows||!rows.length){el.innerHTML='<div class="empty">Tabela não disponível no arquivo carregado.</div>';return;}const cols=columns||Object.keys(rows[0]);el.innerHTML=`<table><thead><tr>${cols.map(c=>`<th>${esc(labels[c]||c.replaceAll('_',' '))}</th>`).join('')}</tr></thead><tbody>${rows.map(r=>`<tr>${cols.map(c=>{let v=r[c];if(typeof v==='number')v=fmt(v,2);else if(v===null||v===undefined)v='—';return `<td>${esc(v)}</td>`}).join('')}</tr>`).join('')}</tbody></table>`}
+function firstColumn(rows,candidates){if(!rows.length)return null;for(const c of candidates)if(c in rows[0])return c;return null}
+function avg(rows,col){const v=rows.map(r=>valueFor(r,col)).filter(v=>v!==null);return v.length? v.reduce((a,b)=>a+b,0)/v.length:null}
+function last(rows,col){for(let i=rows.length-1;i>=0;i--){const v=valueFor(rows[i],col);if(v!==null)return {v,row:rows[i]}}return null}
+function renderKPIs(){const rows=monthly();const cards=[
+ ['Tarifa nominal média','Tarifa_total_media_distribuidoras','R$/MWh'],
+ ['Tarifa real média','Tarifa_total_real_base2020','R$/MWh · preços de 2020'],
+ ['Consumo EPE mais recente','EPE_Consumo_residencial_MWh','MWh/mês'],
+ ['Meses no calendário',null,'Jan/2017–Dez/2025']
+ ];$('kpis').innerHTML=cards.map((c,i)=>{let val=i===3?String(rows.length):fmt(i===2?last(rows,c[1])?.v:avg(rows,c[1]),i===2?0:2);if(i===2&&val==='—')val='—';return `<div class="card"><span class="kpi-accent">${['⌁','↗','⚡','▦'][i]}</span><div class="kpi-label">${c[0]}</div><div class="kpi-value">${val}</div><div class="kpi-foot">${i===2?'Última observação disponível':i===3?'Grade do calendário; não implica 108 dados para todas as fontes':c[2]}</div></div>`}).join('');$('kpis').hidden=false;$('overviewEmpty').hidden=true;}
+function renderAll(){const rows=monthly(); if(!rows.length){$('overviewEmpty').hidden=false;return;}renderKPIs();
+ const tarifa= [seriesFromMonthly('Tarifa_total_media_distribuidoras','Total nominal','#24815f'),seriesFromMonthly('Tarifa_total_real_base2020','Total real (base 2020)','#477eaa')];svgChart('overviewTariff',tarifa,'R$/MWh');svgChart('tariffTrend',tarifa,'R$/MWh');
+ svgChart('overviewEpe',[seriesFromMonthly('EPE_Consumo_residencial_MWh','Consumo residencial EPE','#c98235')],'MWh/mês');svgChart('epeConsumption',[seriesFromMonthly('EPE_Consumo_residencial_MWh','Consumo residencial EPE','#c98235')],'MWh/mês');svgChart('epePerUnit',[seriesFromMonthly('EPE_MWh_por_unidade_consumidora','MWh por unidade consumidora','#5e88a8')],'MWh/unidade');
+ svgChart('tariffComponents',[seriesFromMonthly('TUSD_media_distribuidoras','TUSD','#24815f'),seriesFromMonthly('TE_media_distribuidoras','TE','#c98235')],'R$/MWh');
+ svgChart('energyInflation',[seriesFromMonthly('Energia_eletrica_residencial','Variação mensal da energia elétrica','#c98235'),seriesFromMonthly('IPCA_geral','IPCA geral','#477eaa')],'% ao mês');
+ svgChart('priceIndices',[seriesFromMonthly('Indice_preco_energia_dez2019_100','Energia elétrica residencial','#24815f'),seriesFromMonthly('Indice_IPCA_geral_dez2019_100','IPCA geral','#477eaa')],'Índice: dez/2019 = 100');
+ svgChart('decChart',[seriesFromMonthly('DEC_mensal_historico_nao_ponderado','2017–2019: média simples sem NumCon','#c98235'),seriesFromMonthly('DEC_mensal_global','2020–2025: painel ponderado por NumCon','#24815f')],'DEC');
+ svgChart('fecChart',[seriesFromMonthly('FEC_mensal_historico_nao_ponderado','2017–2019: média simples sem NumCon','#c98235'),seriesFromMonthly('FEC_mensal_global','2020–2025: painel ponderado por NumCon','#477eaa')],'FEC');
+ const cov=DATA.coverage_calculated||[];renderTable('overviewCoverage',cov,['Variavel','N_validos','N_ausentes','Cobertura_pct','Primeira_data_valida','Ultima_data_valida'],{'Variavel':'Variável','N_validos':'Meses válidos','N_ausentes':'Meses ausentes','Cobertura_pct':'Cobertura (%)','Primeira_data_valida':'Primeiro mês','Ultima_data_valida':'Último mês'});renderTable('coverageTable',cov,null,{'Variavel':'Variável','N_validos':'Meses válidos','N_ausentes':'Meses ausentes','Cobertura_pct':'Cobertura (%)'});
+ const annual=tableRows('annual_tariffs');renderTable('annualTariffs',annual);
+ const dcf=tableRows('decfec_coverage');renderTable('decfecCoverage',dcf);
+ const period=tableRows('period_descriptive');renderTable('periodStats',period);
+ const hac=tableRows('regression_hac');renderTable('hacTable',hac);
+ const hs=tableRows('hac_sensitivity');renderTable('hacSensitivity',hs);
+ renderTable('corrLevels',tableRows('correlations_levels'));renderTable('corrDiff',tableRows('correlations_differences'));renderTable('corrYoy',tableRows('correlations_yoy'));renderTable('epeValidation',tableRows('epe_validation'));
+ const notes=DATA.metadata?.observacoes||[];$('methodNotes').innerHTML='<ul>'+notes.map(n=>`<li>${esc(n)}</li>`).join('')+'</ul>';
+ const md=DATA.metadata||{};$('periodBadge').textContent=`${md.meses_no_calendario||rows.length} meses no calendário`;$('headerStatus').innerHTML='<span class="dot"></span>Dados carregados';$('loadStatus').textContent=`${md.titulo||'Dados do projeto'} · exportado em ${md.exportado_em||'data não informada'} · ${Object.keys(DATA.tables||{}).length} tabelas.`;
+}
+function validateDashboardData(d){
+ if(!d || !d.tables || !d.tables.monthly || !Array.isArray(d.tables.monthly.rows)) throw new Error('JSON sem a tabela mensal. Gere o arquivo pelo exportador do repositório.');
+ if(!d.tables.monthly.rows.length) throw new Error('A tabela mensal está vazia. Execute o notebook até a etapa estatística final antes de exportar.');
+ if(!('Data_ref' in d.tables.monthly.rows[0])) throw new Error('A tabela mensal não contém a coluna Data_ref.');
+ return d;
+}
+function applyDashboardData(d, originLabel){
+ DATA=validateDashboardData(d); renderAll();
+ const n=DATA.tables.monthly.rows.length;
+ const missing=DATA.metadata?.colunas_de_grafico_ausentes||[];
+ $('loadStatus').textContent=`Dados carregados de ${originLabel}: ${n} meses; ${Object.keys(DATA.tables).length} tabelas.${missing.length?' Colunas ausentes: '+missing.join(', '):' Colunas principais localizadas.'}`;
+ if(missing.length){$('headerStatus').innerHTML='<span class="dot" style="background:#d4a65c"></span>Dados parciais';}
+}
+$('jsonFile').addEventListener('change',e=>{
+ const f=e.target.files?.[0]; if(!f)return;
+ $('loadStatus').textContent='Lendo '+f.name+'…';
+ const reader=new FileReader();
+ reader.onerror=()=>{$('loadStatus').textContent='Não foi possível ler o arquivo selecionado.';};
+ reader.onload=()=>{try{applyDashboardData(JSON.parse(reader.result),f.name);}catch(err){DATA=null;$('loadStatus').textContent='Falha ao carregar dados: '+err.message;$('headerStatus').innerHTML='<span class="dot" style="background:#d36d6d"></span>Erro no arquivo';}};
+ reader.readAsText(f,'utf-8');
+});
+async function autoLoadPublishedData(){
+ const relativePath='./data/dashboard_eletrobras_dados_2017_2025.json';
+ $('loadStatus').textContent='Procurando dados publicados em '+relativePath+'…';
+ try{
+   const url=new URL(relativePath, document.baseURI);
+   const response=await fetch(url.href,{cache:'no-store'});
+   if(!response.ok) throw new Error('HTTP '+response.status);
+   const d=await response.json();
+   applyDashboardData(d,'arquivo publicado no repositório');
+ }catch(err){
+   $('headerStatus').innerHTML='<span class="dot" style="background:#d4a65c"></span>Aguardando JSON';
+   if(location.protocol==='file:'){
+     $('loadStatus').textContent='O carregamento automático funciona quando publicado no GitHub Pages. Para abrir este HTML diretamente no computador, selecione o JSON manualmente.';
+   }else{
+     $('loadStatus').textContent='JSON não encontrado em data/dashboard_eletrobras_dados_2017_2025.json. Adicione esse arquivo ao repositório e atualize a página. Detalhe: '+err.message;
+   }
+ }
+}
+autoLoadPublishedData();
+document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('active',x===b));document.querySelectorAll('.section').forEach(x=>x.classList.toggle('active',x.id===b.dataset.tab));}));
+</script>
+</body>
+</html>
