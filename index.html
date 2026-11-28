@@ -2,12 +2,51 @@
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Projeto Eletrobras | Dashboard 2017–2025 — GitHub Pages v31</title>
+<title>Projeto Eletrobras | Dashboard 2017–2025 — GitHub Pages v32</title>
 <style>
 :root{--bg:#f3f6f8;--navy:#10283f;--navy2:#1e4960;--green:#24815f;--green-soft:#e3f2eb;--ink:#17283a;--muted:#657789;--line:#e1e8ed;--white:#fff;--orange:#c98235;--red:#b95353;--blue:#4679a6;--shadow:0 8px 24px rgba(16,40,63,.065)}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,Segoe UI,Arial,sans-serif}
 header{background:linear-gradient(115deg,#10283f,#1e4960);color:#fff;padding:26px max(22px,calc((100vw - 1440px)/2));position:relative;overflow:hidden}header:after{content:"";position:absolute;width:380px;height:380px;border:1px solid rgba(255,255,255,.10);border-radius:50%;right:7%;top:-270px;box-shadow:0 0 0 38px rgba(255,255,255,.025),0 0 0 82px rgba(255,255,255,.018)}.topline,.hero-bottom{display:flex;align-items:center;justify-content:space-between;gap:18px;position:relative;z-index:1}.brand{display:flex;align-items:center;gap:13px}.mark{width:43px;height:43px;border:1px solid rgba(255,255,255,.45);border-radius:12px;display:grid;place-items:center;color:#a4e2c5;font-size:23px;font-weight:800}.eyebrow{font-size:10px;letter-spacing:1.7px;text-transform:uppercase;color:#a9c2d2;font-weight:750}h1{font-size:clamp(24px,3vw,35px);margin:5px 0 0;letter-spacing:-.7px}.headmeta{font-size:11px;line-height:1.65;color:#c7d4dc;text-align:right}.hero-bottom{align-items:flex-end;margin-top:23px}.hero-bottom p{margin:0;color:#c9d8e0;font-size:13px;max-width:790px;line-height:1.55}.status{display:inline-flex;align-items:center;gap:7px;border:1px solid rgba(164,226,197,.35);color:#c2ebd5;border-radius:30px;padding:7px 11px;font-size:11px;white-space:nowrap}.dot{width:7px;height:7px;background:#70d5a2;border-radius:50%}
 main{max-width:1480px;margin:0 auto;padding:22px}.loader{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;align-items:center;justify-content:space-between;gap:15px;box-shadow:var(--shadow);margin-bottom:17px;flex-wrap:wrap}.loader-left{display:flex;align-items:center;gap:12px;min-width:260px}.load-icon{height:37px;width:37px;border-radius:10px;background:#e8f1f5;color:var(--navy2);display:grid;place-items:center;font-size:18px}.loader strong{font-size:13px}.loader small{display:block;color:var(--muted);margin-top:3px;font-size:11px}.loader-actions{display:flex;align-items:center;gap:9px;flex-wrap:wrap}.filebtn{display:inline-flex;align-items:center;gap:8px;background:var(--navy);color:white;border-radius:8px;padding:10px 13px;font-size:12px;font-weight:700;cursor:pointer}.filebtn input{display:none}.status-text{font-size:11px;color:var(--muted);max-width:300px}.tabs{display:flex;gap:7px;flex-wrap:wrap;margin:0 0 18px}.tab{border:1px solid var(--line);background:#fff;color:#506274;padding:10px 14px;border-radius:8px;font-weight:700;font-size:12px;cursor:pointer}.tab.active,.tab:hover{background:var(--navy);border-color:var(--navy);color:white}.section{display:none}.section.active{display:block}.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin:4px 0 14px}.section-head h2{font-size:19px;margin:0;color:var(--navy)}.section-head p{font-size:12px;color:var(--muted);margin:5px 0 0;line-height:1.45}.grid{display:grid;gap:14px}.kpis{grid-template-columns:repeat(4,minmax(0,1fr));margin-bottom:15px}.card{background:var(--white);border:1px solid #e8edf1;border-radius:12px;box-shadow:var(--shadow);padding:16px;min-width:0}.kpi-label{font-size:10px;color:var(--muted);font-weight:750;letter-spacing:.35px;text-transform:uppercase}.kpi-value{font-size:clamp(22px,2.4vw,29px);font-weight:780;color:var(--navy);margin:8px 0 4px;letter-spacing:-.7px}.kpi-foot{font-size:10px;color:#80909e;line-height:1.4}.kpi-accent{float:right;color:var(--green);font-size:17px;background:var(--green-soft);width:30px;height:30px;border-radius:9px;display:grid;place-items:center}.two{grid-template-columns:1.1fr .9fr}.three{grid-template-columns:repeat(3,1fr)}.chart-card{background:#fff;border:1px solid #e8edf1;border-radius:12px;box-shadow:var(--shadow);padding:16px;margin-bottom:14px;min-width:0}.chart-title{font-size:13px;font-weight:750;color:var(--navy);margin:0 0 4px}.chart-sub{font-size:10px;color:var(--muted);margin:0 0 10px;line-height:1.4}.chart-wrap{height:295px;position:relative;overflow:hidden}.chart-wrap svg{width:100%;height:100%;display:block}.empty{height:100%;display:grid;place-items:center;color:#83919d;font-size:12px;text-align:center;border:1px dashed #d7e0e6;border-radius:8px;padding:20px}.table-wrap{overflow:auto;max-height:420px}table{border-collapse:collapse;width:100%;font-size:11px;white-space:nowrap}th{text-align:left;color:#758594;font-size:9px;text-transform:uppercase;letter-spacing:.55px;padding:10px 9px;border-bottom:1px solid var(--line);position:sticky;top:0;background:#fbfcfd;z-index:1}td{padding:10px 9px;border-bottom:1px solid #eff2f5;color:#344657}tbody tr:hover{background:#f7fafb}.note{border-left:3px solid var(--orange);padding:11px 13px;background:#fffaf3;border-radius:0 8px 8px 0;color:#6e5a42;font-size:11px;line-height:1.55;margin:10px 0 14px}.info{border-left:3px solid var(--blue);padding:11px 13px;background:#f3f8fc;border-radius:0 8px 8px 0;color:#486078;font-size:11px;line-height:1.55;margin:10px 0 14px}.muted{color:var(--muted)}.badge{font-size:9px;padding:4px 7px;border-radius:20px;background:#edf4f0;color:#34745a;font-weight:750;display:inline-block}.legend{display:flex;gap:12px;flex-wrap:wrap;font-size:10px;color:var(--muted);margin-top:7px}.legend span{display:inline-flex;align-items:center;gap:5px}.swatch{width:17px;height:3px;border-radius:2px;display:inline-block}.two-tables{display:grid;grid-template-columns:1fr 1fr;gap:14px}.footer{color:#81909d;text-align:center;font-size:10px;padding:18px 0 4px;line-height:1.6}.empty-state{padding:28px;background:#fff;border:1px dashed #cbd7df;border-radius:12px;text-align:center;color:var(--muted);line-height:1.6;font-size:12px}.small{font-size:10px;color:var(--muted)}
+
+/* v32 — filtros, heatmaps e comparação estatística */
+.filterbar{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:grid;grid-template-columns:repeat(4,minmax(130px,1fr)) auto;gap:12px;align-items:end;margin:0 0 15px;box-shadow:var(--shadow)}
+.filter-field{display:flex;flex-direction:column;gap:5px}.filter-field label{font-size:10px;color:var(--muted);font-weight:750;letter-spacing:.4px;text-transform:uppercase}
+.filter-field select{width:100%;padding:9px 10px;border:1px solid #ccd7df;border-radius:8px;background:#fff;color:var(--ink);font-size:12px}
+.filter-actions{display:flex;gap:8px}.filter-actions button,.action-btn{border:0;border-radius:8px;background:var(--navy);color:#fff;padding:10px 13px;font-size:11px;font-weight:750;cursor:pointer}.filter-actions button.secondary{background:#edf2f5;color:#40566a}
+.filter-hint{grid-column:1/-1;margin:0;color:var(--muted);font-size:10px;line-height:1.45}
+.focus-card{margin-bottom:14px}
+.heatmaps{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.heat-card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px;min-width:0}
+.heat-title{font-size:12px;font-weight:800;color:var(--navy);margin-bottom:8px}
+.heat-scroll{overflow:auto}
+.heat-grid{display:grid;gap:3px;min-width:650px}
+.heat-cell{display:grid;place-items:center;min-height:37px;border-radius:4px;font-size:9px;font-variant-numeric:tabular-nums;cursor:default}
+.heat-head{font-size:9px;line-height:1.15;color:#617486;text-align:center;padding:4px;display:flex;align-items:end;justify-content:center;overflow-wrap:anywhere}
+.heat-row-label{font-size:9px;line-height:1.2;color:#4d6173;display:flex;align-items:center;padding-right:4px;overflow-wrap:anywhere}
+.heat-legend{display:flex;align-items:center;gap:7px;margin-top:10px;font-size:9px;color:var(--muted)}
+.heat-gradient{height:8px;width:130px;border-radius:10px;background:linear-gradient(90deg,#b95353,#f7f8fa,#24815f)}
+.period-controls{display:flex;gap:10px;align-items:end;flex-wrap:wrap;margin-bottom:12px}
+.period-controls .filter-field{min-width:240px}
+.period-bars{display:grid;gap:13px;padding:8px 2px}
+.period-bar-row{display:grid;grid-template-columns:minmax(135px,190px) 1fr minmax(90px,120px);gap:10px;align-items:center}
+.period-bar-label{font-size:11px;color:#42576a;font-weight:700}
+.period-bar-track{height:23px;background:#f0f4f6;border-radius:6px;overflow:hidden;position:relative}
+.period-bar-fill{height:100%;border-radius:6px;min-width:2px}
+.period-bar-value{text-align:right;font-size:11px;color:var(--navy);font-weight:800;font-variant-numeric:tabular-nums}
+.period-bar-n{font-size:9px;color:var(--muted);font-weight:500}
+.coefficient-card{border:1px solid var(--line);border-radius:10px;padding:13px;background:#fff;margin-bottom:10px}
+.coeff-head{display:flex;justify-content:space-between;gap:8px;align-items:center;margin-bottom:8px}
+.coeff-head strong{font-size:11px;color:var(--navy)}
+.coeff-value{font-size:11px;font-weight:800;color:var(--navy)}
+.coeff-svg{width:100%;height:74px;display:block}
+.pill-sig{display:inline-block;border-radius:20px;padding:4px 7px;font-size:9px;font-weight:800;background:#e8f3ed;color:#26704f}
+.pill-ns{display:inline-block;border-radius:20px;padding:4px 7px;font-size:9px;font-weight:800;background:#f2f4f6;color:#687987}
+.stat-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.select-note{font-size:10px;color:var(--muted);margin:5px 0 10px}
+@media(max-width:900px){.filterbar{grid-template-columns:repeat(2,minmax(0,1fr))}.filter-actions{grid-column:1/-1}.heatmaps,.stat-grid{grid-template-columns:1fr}}
+@media(max-width:560px){.filterbar{grid-template-columns:1fr 1fr}.period-bar-row{grid-template-columns:1fr auto}.period-bar-track{grid-column:1/-1;grid-row:2}.period-bar-value{grid-column:2;grid-row:1}.period-controls .filter-field{min-width:100%}}
+
 @media(max-width:950px){.kpis{grid-template-columns:repeat(2,1fr)}.two,.three,.two-tables{grid-template-columns:1fr}.headmeta{display:none}}@media(max-width:560px){main{padding:13px}.kpis{grid-template-columns:1fr 1fr}.card{padding:13px}.chart-card{padding:12px}.chart-wrap{height:245px}.hero-bottom{align-items:flex-start;flex-direction:column}}
 </style>
 </head>
@@ -17,19 +56,41 @@ main{max-width:1480px;margin:0 auto;padding:22px}.loader{background:#fff;border:
   <div class="hero-bottom"><p>Tarifas homologadas, inflação, consumo residencial e continuidade do fornecimento. A visualização respeita a cobertura efetiva de cada fonte e as diferenças de metodologia entre séries.</p><span class="status" id="headerStatus"><span class="dot" style="background:#d4a65c"></span>Aguardando dados reais</span></div>
 </header>
 <main>
+
+  <section class="filterbar" aria-label="Filtros do dashboard">
+    <div class="filter-field"><label for="yearStart">Ano inicial</label><select id="yearStart"></select></div>
+    <div class="filter-field"><label for="yearEnd">Ano final</label><select id="yearEnd"></select></div>
+    <div class="filter-field"><label for="focusIndicator">Indicador em destaque</label><select id="focusIndicator">
+      <option value="Tarifa_total_media_distribuidoras">Tarifa total nominal</option>
+      <option value="Tarifa_total_real_base2020">Tarifa total real (base 2020)</option>
+      <option value="TUSD_media_distribuidoras">TUSD</option>
+      <option value="TE_media_distribuidoras">TE</option>
+      <option value="Energia_eletrica_residencial">Variação mensal da energia elétrica</option>
+      <option value="IPCA_geral">IPCA geral mensal</option>
+      <option value="EPE_Consumo_residencial_MWh">Consumo residencial EPE</option>
+      <option value="EPE_MWh_por_unidade_consumidora">Consumo EPE por unidade</option>
+      <option value="DEC_mensal_historico_nao_ponderado">DEC histórico (2017–2019)</option>
+      <option value="DEC_mensal_global">DEC ponderado (2020–2025)</option>
+      <option value="FEC_mensal_historico_nao_ponderado">FEC histórico (2017–2019)</option>
+      <option value="FEC_mensal_global">FEC ponderado (2020–2025)</option>
+    </select></div>
+    <div class="filter-actions"><button id="applyFilters">Aplicar filtros</button><button class="secondary" id="resetFilters">Limpar</button></div>
+    <p class="filter-hint">O intervalo de anos filtra os gráficos de séries temporais e os indicadores em destaque. A comparação por fases, as correlações e as regressões mantêm suas amostras originais do período completo de 2017–2025.</p>
+  </section>
   <div class="loader">
     <div class="loader-left"><div class="load-icon">↥</div><div><strong>Dados reais do projeto</strong><small>No GitHub Pages, o painel procura automaticamente o JSON na pasta data/.</small></div></div>
     <div class="loader-actions"><label class="filebtn">Selecionar JSON de dados<input id="jsonFile" type="file" accept=".json,application/json"></label><span class="status-text" id="loadStatus">Tentando localizar data/dashboard_eletrobras_dados_2017_2025.json…</span></div>
     <div class="info" style="flex-basis:100%;margin:2px 0 0"><b>Publicação no GitHub:</b> gere o JSON pelo exportador do Colab e envie-o para a pasta <code>data/</code> do repositório com o nome <code>dashboard_eletrobras_dados_2017_2025.json</code>. O site tentará carregá-lo automaticamente. Para testar localmente, use “Selecionar JSON de dados”.</div>
   </div>
   <nav class="tabs" aria-label="Seções do dashboard">
-    <button class="tab active" data-tab="overview">Visão geral</button><button class="tab" data-tab="tariffs">Tarifas</button><button class="tab" data-tab="prices">Preços e IPCA</button><button class="tab" data-tab="consumption">Consumo EPE</button><button class="tab" data-tab="continuity">DEC / FEC</button><button class="tab" data-tab="analysis">Robustez e correlações</button><button class="tab" data-tab="coverage">Cobertura e método</button>
+    <button class="tab active" data-tab="overview">Visão geral</button><button class="tab" data-tab="tariffs">Tarifas</button><button class="tab" data-tab="prices">Preços e IPCA</button><button class="tab" data-tab="consumption">Consumo EPE</button><button class="tab" data-tab="continuity">DEC / FEC</button><button class="tab" data-tab="analysis">Robustez e correlações</button><button class="tab" data-tab="periods">Comparação estatística</button><button class="tab" data-tab="coverage">Cobertura e método</button>
   </nav>
 
   <section id="overview" class="section active">
     <div class="section-head"><div><h2>Visão geral</h2><p>Resumo dos indicadores observados entre 2017 e 2025. As métricas são calculadas após o carregamento do arquivo real.</p></div><span class="badge" id="periodBadge">108 meses no calendário</span></div>
     <div id="overviewEmpty" class="empty-state"><b>O dashboard ainda não recebeu a base de dados.</b><br>Isso não é erro dos gráficos: o HTML é a interface e os dados reais ficam no seu Google Drive.<br><br>1. Execute o notebook v28 até a célula 76.<br>2. Rode o exportador v30 no mesmo Colab.<br>3. Selecione aqui o JSON baixado pelo Colab.<br><br>Depois do carregamento, os indicadores, gráficos e tabelas serão preenchidos automaticamente.</div>
     <div id="kpis" class="grid kpis" hidden></div>
+    <div class="chart-card focus-card"><h3 class="chart-title">Indicador selecionado</h3><p class="chart-sub">O gráfico acompanha o indicador escolhido no filtro superior e respeita o intervalo de anos selecionado.</p><div id="focusIndicatorChart" class="chart-wrap"></div></div>
     <div class="grid two">
       <div class="chart-card"><h3 class="chart-title">Tarifa residencial — nominal e real</h3><p class="chart-sub">Média entre distribuidoras. Tarifa homologada não equivale à conta final.</p><div id="overviewTariff" class="chart-wrap"></div></div>
       <div class="chart-card"><h3 class="chart-title">Consumo residencial EPE</h3><p class="chart-sub">Série nacional conforme a geografia e o tipo de consumidor validados no ETL.</p><div id="overviewEpe" class="chart-wrap"></div></div>
@@ -65,10 +126,54 @@ main{max-width:1480px;margin:0 auto;padding:22px}.loader{background:#fff;border:
     <div class="section-head"><div><h2>Robustez, comparação e correlações</h2><p>Resultados estatísticos exportados pelo notebook, com N e especificação quando disponíveis.</p></div></div>
     <div class="chart-card"><h3 class="chart-title">Estatística descritiva por fase</h3><div id="periodStats" class="table-wrap"></div></div>
     <div class="grid two"><div class="chart-card"><h3 class="chart-title">Regressão segmentada — HAC/Newey–West</h3><p class="chart-sub">Mudanças de nível e inclinação após 2022/2023; interpretação associativa.</p><div id="hacTable" class="table-wrap"></div></div><div class="chart-card"><h3 class="chart-title">Sensibilidade das defasagens HAC</h3><div id="hacSensitivity" class="table-wrap"></div></div></div>
+
+    <div class="chart-card">
+      <div class="section-head"><div><h3 class="chart-title">Mapa de calor das correlações</h3><p class="chart-sub">Matrizes simétricas de Pearson e Spearman. Passe o cursor sobre uma célula para ver variáveis e número de pares.</p></div>
+      <div class="filter-field"><label for="corrSample">Amostra da correlação</label><select id="corrSample"><option value="correlations_levels">Níveis</option><option value="correlations_differences">Primeiras diferenças</option><option value="correlations_yoy">Variações interanuais (YoY)</option></select></div></div>
+      <div id="heatmaps" class="heatmaps"></div>
+    </div>
     <div class="two-tables"><div class="chart-card"><h3 class="chart-title">Correlações em níveis</h3><div id="corrLevels" class="table-wrap"></div></div><div class="chart-card"><h3 class="chart-title">Correlações em primeiras diferenças</h3><div id="corrDiff" class="table-wrap"></div></div></div>
     <div class="chart-card"><h3 class="chart-title">Correlações interanuais (YoY)</h3><div id="corrYoy" class="table-wrap"></div></div>
   </section>
 
+
+  <section id="periods" class="section">
+    <div class="section-head"><div><h2>Comparação estatística por período</h2><p>Comparação das médias observadas em 2017–2021, 2022 e 2023–2025; as quantidades válidas variam por indicador.</p></div></div>
+    <div class="note"><b>Interpretação:</b> 2022 é mantido como fase de transição. As comparações são descritivas e não isolam o efeito causal da privatização. Para DEC/FEC, a cobertura anterior a 2020 usa a média histórica não ponderada; os modelos HAC seguem a amostra e especificação exportadas pelo notebook.</div>
+    <div class="chart-card">
+      <div class="period-controls"><div class="filter-field"><label for="periodMetric">Indicador para comparar as fases</label><select id="periodMetric">
+        <option value="Tarifa_total_media_distribuidoras">Tarifa total nominal (R$/MWh)</option>
+        <option value="Tarifa_total_real_base2020">Tarifa total real (R$/MWh, base 2020)</option>
+        <option value="TUSD_media_distribuidoras">TUSD média (R$/MWh)</option>
+        <option value="TE_media_distribuidoras">TE média (R$/MWh)</option>
+        <option value="Energia_eletrica_residencial">Variação mensal da energia elétrica (%)</option>
+        <option value="IPCA_geral">IPCA geral mensal (%)</option>
+        <option value="EPE_Consumo_residencial_MWh">Consumo residencial EPE (MWh)</option>
+        <option value="EPE_MWh_por_unidade_consumidora">EPE por unidade consumidora (MWh)</option>
+        <option value="DEC_mensal_global">DEC global (2020–2025)</option>
+        <option value="FEC_mensal_global">FEC global (2020–2025)</option>
+      </select></div></div>
+      <div id="periodCompareChart" class="period-bars"></div>
+      <div id="periodMetricTable" class="table-wrap"></div>
+    </div>
+    <div class="section-head"><div><h2>Regressão segmentada com erros HAC</h2><p>Coeficientes pós-2023 conforme a especificação exportada pelo notebook; intervalos de confiança e valores-p quando disponíveis.</p></div></div>
+    <div class="chart-card">
+      <div class="period-controls"><div class="filter-field"><label for="regressionVariable">Variável da regressão</label><select id="regressionVariable"></select></div></div>
+      <div class="stat-grid">
+        <div><h3 class="chart-title">Mudança de nível pós-2023</h3><p class="chart-sub">Coeficiente e IC 95% (quando disponível).</p><div id="regressionLevelChart"></div></div>
+        <div><h3 class="chart-title">Mudança de inclinação mensal pós-2023</h3><p class="chart-sub">Coeficiente mensal; o arquivo não contém IC 95% para este coeficiente.</p><div id="regressionSlopeChart"></div></div>
+      </div>
+      <div id="regressionResultTable" class="table-wrap"></div>
+    </div>
+    <div class="section-head"><div><h2>Comparação entre especificações tarifárias</h2><p>Média geral das distribuidoras versus painel tarifário fixo, ambas em amostra comum de 108 meses.</p></div></div>
+    <div class="chart-card">
+      <div class="stat-grid">
+        <div><h3 class="chart-title">Efeito de nível pós-2023</h3><p class="chart-sub">Coeficientes com IC 95% HAC.</p><div id="modelLevelChart"></div></div>
+        <div><h3 class="chart-title">Mudança de inclinação por mês</h3><p class="chart-sub">Coeficientes com IC 95% HAC.</p><div id="modelSlopeChart"></div></div>
+      </div>
+      <div id="modelComparisonTable" class="table-wrap"></div>
+    </div>
+  </section>
   <section id="coverage" class="section">
     <div class="section-head"><div><h2>Cobertura, fontes e metodologia</h2><p>Registro da presença das observações e das ressalvas necessárias para interpretação.</p></div></div>
     <div class="chart-card"><h3 class="chart-title">Cobertura por variável</h3><div id="coverageTable" class="table-wrap"></div></div>
@@ -88,7 +193,7 @@ function dateFor(row){return new Date(row.Data_ref||row.AnoMes||row.Data||row.da
 function seriesFromMonthly(col,label,color,rows=monthly()){return {label,color,points:rows.map(r=>({date:dateFor(r),value:valueFor(r,col)})).filter(p=>!isNaN(p.date.getTime()))}}
 function svgChart(id,series,unit=''){const host=$(id); if(!host)return; const all=series.flatMap(s=>s.points.filter(p=>p.value!==null&&Number.isFinite(p.value))); if(!all.length){host.innerHTML='<div class="empty">Não há observações válidas para esta variável no arquivo carregado.</div>';return;}
  const W=850,H=300,L=66,R=20,T=18,B=44,plotW=W-L-R,plotH=H-T-B; const min=Math.min(...all.map(p=>p.value)),max=Math.max(...all.map(p=>p.value)); let lo=min,hi=max; if(lo===hi){lo-=Math.abs(lo||1)*.1;hi+=Math.abs(hi||1)*.1;} else {const pad=(hi-lo)*.1;lo-=pad;hi+=pad;}
- const t0=new Date('2017-01-01T00:00:00').getTime(),t1=new Date('2026-01-01T00:00:00').getTime(); const x=d=>L+(d.getTime()-t0)/(t1-t0)*plotW; const y=v=>T+(hi-v)/(hi-lo)*plotH;
+ const ya=Number($('yearStart')?.value||2017),yb=Number($('yearEnd')?.value||2025);const t0=new Date(ya+'-01-01T00:00:00').getTime(),t1=new Date((yb+1)+'-01-01T00:00:00').getTime(); const x=d=>L+(d.getTime()-t0)/(t1-t0)*plotW; const y=v=>T+(hi-v)/(hi-lo)*plotH;
  let out=[`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Gráfico de série temporal">`];
  // Destaque do ano de transição.
  out.push(`<rect x="${x(new Date('2022-01-01'))}" y="${T}" width="${x(new Date('2023-01-01'))-x(new Date('2022-01-01'))}" height="${plotH}" fill="#8b98a4" opacity=".14"/>`);
@@ -166,6 +271,182 @@ async function autoLoadPublishedData(){
    }
  }
 }
+
+/* ===== v32: filtros interativos, heatmaps e comparação por fases ===== */
+const V32_LABELS={
+ Tarifa_total_media_distribuidoras:'Tarifa nominal',Tarifa_total_real_base2020:'Tarifa real',
+ Tarifa_total_real_painel_fixo_base2020:'Tarifa real painel fixo',TUSD_media_distribuidoras:'TUSD',
+ TE_media_distribuidoras:'TE',IPCA_geral:'IPCA geral',Energia_eletrica_residencial:'Variação energia',
+ Indice_IPCA_geral_dez2019_100:'Índice IPCA',Indice_preco_energia_dez2019_100:'Índice energia',
+ EPE_Consumo_residencial_MWh:'Consumo EPE',EPE_MWh_por_unidade_consumidora:'MWh por UC',
+ DEC_mensal_global:'DEC',FEC_mensal_global:'FEC'
+};
+const V32_COLORS=['#24815f','#477eaa','#c98235'];
+function v32Years(){
+ const a=Number($('yearStart')?.value||2017),b=Number($('yearEnd')?.value||2025);
+ return [Math.min(a,b),Math.max(a,b)];
+}
+function v32FilteredRows(rows=monthly()){
+ const [a,b]=v32Years();
+ return rows.filter(r=>Number(r.Ano)>=a&&Number(r.Ano)<=b);
+}
+function v32Series(col,label,color){
+ const rows=v32FilteredRows();
+ return {label,color,points:rows.map(r=>({date:dateFor(r),value:valueFor(r,col)})).filter(p=>!isNaN(p.date.getTime()))};
+}
+function v32InitFilters(){
+ const start=$('yearStart'),end=$('yearEnd');
+ if(!start||!end)return;
+ for(let y=2017;y<=2025;y++){start.add(new Option(String(y),String(y)));end.add(new Option(String(y),String(y)));}
+ start.value='2017';end.value='2025';
+ const apply=()=>{let a=Number(start.value),b=Number(end.value);if(a>b){if(document.activeElement===start)end.value=String(a);else start.value=String(b);}
+   renderAll();};
+ $('applyFilters').addEventListener('click',apply);
+ $('resetFilters').addEventListener('click',()=>{start.value='2017';end.value='2025';$('focusIndicator').value='Tarifa_total_media_distribuidoras';apply();});
+ $('focusIndicator').addEventListener('change',()=>{if(DATA)v32RenderFocus();});
+ $('corrSample').addEventListener('change',v32RenderHeatmaps);
+ $('periodMetric').addEventListener('change',v32RenderPeriod);
+ $('regressionVariable').addEventListener('change',v32RenderRegression);
+}
+function v32RenderFocus(){
+ if(!DATA)return;
+ const col=$('focusIndicator').value;
+ const [a,b]=v32Years();
+ const name=V32_LABELS[col]||col;
+ const row=monthly().find(r=>valueFor(r,col)!==null);
+ const unit=(DATA.tables.coverage?.rows||[]).find(r=>r.Variavel===col)?.Unidade_interpretacao||'unidade conforme a fonte';
+ $('focusIndicatorChart').parentElement.querySelector('.chart-title').textContent='Indicador selecionado — '+name;
+ $('focusIndicatorChart').parentElement.querySelector('.chart-sub').textContent='Período '+a+'–'+b+' · '+unit;
+ svgChart('focusIndicatorChart',[v32Series(col,name,'#24815f')],unit);
+}
+function v32HeatColor(v){
+ if(v===null||!Number.isFinite(v))return '#f1f4f6';
+ const alpha=.10+.62*Math.abs(v);
+ return v>=0?'rgba(36,129,95,'+alpha+')':'rgba(185,83,83,'+alpha+')';
+}
+function v32HeatHtml(rows,metric,title){
+ const vars=[...new Set(rows.flatMap(r=>[r.Variavel_A,r.Variavel_B]))];
+ const preferred=['Tarifa_total_media_distribuidoras','Tarifa_total_real_base2020','Tarifa_total_real_painel_fixo_base2020','IPCA_geral','Energia_eletrica_residencial','Indice_IPCA_geral_dez2019_100','Indice_preco_energia_dez2019_100','EPE_Consumo_residencial_MWh','EPE_MWh_por_unidade_consumidora','DEC_mensal_global','FEC_mensal_global'];
+ vars.sort((a,b)=>preferred.indexOf(a)-preferred.indexOf(b));
+ const map=new Map();
+ rows.forEach(r=>{map.set(r.Variavel_A+'||'+r.Variavel_B,r);map.set(r.Variavel_B+'||'+r.Variavel_A,r);});
+ const short=v=>V32_LABELS[v]||String(v).replaceAll('_',' ');
+ const makeCell=(a,b)=>{
+  if(a===b)return '<div class="heat-cell" style="background:#173b54;color:#fff" title="'+esc(a)+' · correlação diagonal">1,00</div>';
+  const r=map.get(a+'||'+b);const val=r&&Number.isFinite(Number(r[metric]))?Number(r[metric]):null;
+  if(val===null)return '<div class="heat-cell" style="background:#f1f4f6;color:#9aa5ae" title="Sem par válido">—</div>';
+  const n=r.N_pares??'';
+  return '<div class="heat-cell" style="background:'+v32HeatColor(val)+';color:'+(Math.abs(val)>.58?'#fff':'#21384a')+'" title="'+esc(short(a)+' × '+short(b)+' | '+metric+' = '+val.toFixed(3)+' | N='+n)+'">'+val.toFixed(2).replace('.',',')+'</div>';
+ };
+ let grid='<div class="heat-grid" style="grid-template-columns:118px repeat('+vars.length+',minmax(42px,1fr))"><div></div>'+vars.map(v=>'<div class="heat-head" title="'+esc(v)+'">'+esc(short(v))+'</div>').join('');
+ vars.forEach(a=>{grid+='<div class="heat-row-label" title="'+esc(a)+'">'+esc(short(a))+'</div>'+vars.map(b=>makeCell(a,b)).join('');});
+ grid+='</div>';
+ return '<div class="heat-card"><div class="heat-title">'+title+'</div><div class="heat-scroll">'+grid+'</div><div class="heat-legend"><span>−1</span><i class="heat-gradient"></i><span>+1</span><span>· verde = positiva; vermelho = negativa</span></div></div>';
+}
+function v32RenderHeatmaps(){
+ if(!DATA)return;
+ const key=$('corrSample').value;
+ const rows=tableRows(key);
+ const title=key==='correlations_levels'?'Em níveis':key==='correlations_differences'?'Em primeiras diferenças':'Em variações interanuais (YoY)';
+ if(!rows.length){$('heatmaps').innerHTML='<div class="empty-state">A matriz não está disponível no JSON.</div>';return;}
+ $('heatmaps').innerHTML=v32HeatHtml(rows,'Pearson','Pearson — '+title)+v32HeatHtml(rows,'Spearman','Spearman — '+title);
+}
+const V32_PERIODS=['Pré-marco (2017–2021)','Transição (2022)','Pós-marco (2023–2025)'];
+const V32_METRICS={
+ Tarifa_total_media_distribuidoras:['Tarifa total nominal','Tarifa_total_media_distribuidoras','R$/MWh'],
+ Tarifa_total_real_base2020:['Tarifa total real','Tarifa_total_real_base2020','R$/MWh · preços de 2020'],
+ TUSD_media_distribuidoras:['TUSD média','TUSD_media_distribuidoras','R$/MWh'],
+ TE_media_distribuidoras:['TE média','TE_media_distribuidoras','R$/MWh'],
+ Energia_eletrica_residencial:['Variação mensal da energia elétrica','Energia_eletrica_residencial','% ao mês'],
+ IPCA_geral:['IPCA geral mensal','IPCA_geral','% ao mês'],
+ EPE_Consumo_residencial_MWh:['Consumo residencial EPE','EPE_Consumo_residencial_MWh','MWh/mês'],
+ EPE_MWh_por_unidade_consumidora:['Consumo EPE por unidade','EPE_MWh_por_unidade_consumidora','MWh/unidade'],
+ DEC_mensal_global:['DEC global','DEC_mensal_global','unidade conforme a fonte'],
+ FEC_mensal_global:['FEC global','FEC_mensal_global','unidade conforme a fonte']
+};
+function v32RenderPeriod(){
+ if(!DATA)return;
+ const rows=tableRows('period_descriptive'),metric=$('periodMetric').value,info=V32_METRICS[metric];
+ const max=Math.max(0,...rows.map(r=>Math.abs(Number(r[metric+'_mean'])||0)))||1;
+ const order=V32_PERIODS.map(p=>rows.find(r=>r.Periodo_analitico===p)).filter(Boolean);
+ const colors=['#24815f','#c98235','#477eaa'];
+ $('periodCompareChart').innerHTML=order.map((r,i)=>{
+  const n=Number(r[metric+'_count'])||0,v=Number(r[metric+'_mean']);
+  const pct=Number.isFinite(v)?Math.max(1,Math.abs(v)/max*100):0;
+  return '<div class="period-bar-row"><div class="period-bar-label">'+esc(r.Periodo_analitico)+'<div class="period-bar-n">N = '+n+' meses válidos</div></div><div class="period-bar-track"><div class="period-bar-fill" style="width:'+pct+'%;background:'+colors[i]+'"></div></div><div class="period-bar-value">'+(Number.isFinite(v)?fmt(v,metric.includes('MWh')?0:2):'—')+'</div></div>';
+ }).join('')||'<div class="empty">Sem resultados para este indicador.</div>';
+ const tabRows=order.map(r=>({Periodo:r.Periodo_analitico,N_meses_validos:r[metric+'_count'],Media:r[metric+'_mean'],Mediana:r[metric+'_median'],Desvio_padrao:r[metric+'_std']}));
+ renderTable('periodMetricTable',tabRows,['Periodo','N_meses_validos','Media','Mediana','Desvio_padrao'],{Periodo:'Período',N_meses_validos:'Meses válidos',Media:'Média ('+info[2]+')',Mediana:'Mediana',Desvio_padrao:'Desvio-padrão'});
+}
+function v32CoefficientSvg(value,lo,hi,label,p){
+ const vals=[Number(value),Number(lo),Number(hi)].filter(Number.isFinite);
+ if(!vals.length)return '<div class="empty">Coeficiente não disponível.</div>';
+ let min=Math.min(0,...vals),max=Math.max(0,...vals);if(min===max){min-=1;max+=1;}const pad=(max-min)*.16;min-=pad;max+=pad;
+ const x=v=>28+(v-min)/(max-min)*624,zero=x(0),xx=x(Number(value));
+ const hasCI=Number.isFinite(Number(lo))&&Number.isFinite(Number(hi));
+ return '<svg class="coeff-svg" viewBox="0 0 690 74" role="img" aria-label="'+esc(label)+'"><line x1="28" y1="36" x2="652" y2="36" stroke="#dfe6eb"/><line x1="'+zero+'" y1="10" x2="'+zero+'" y2="58" stroke="#6b7d8b" stroke-dasharray="4 3"/>'+(hasCI?'<line x1="'+x(Number(lo))+'" y1="36" x2="'+x(Number(hi))+'" y2="36" stroke="#477eaa" stroke-width="4" stroke-linecap="round"/><line x1="'+x(Number(lo))+'" y1="27" x2="'+x(Number(lo))+'" y2="45" stroke="#477eaa" stroke-width="2"/><line x1="'+x(Number(hi))+'" y1="27" x2="'+x(Number(hi))+'" y2="45" stroke="#477eaa" stroke-width="2"/>':'')+'<circle cx="'+xx+'" cy="36" r="6" fill="#24815f" stroke="#fff" stroke-width="2"/><text x="28" y="69" font-size="9" fill="#758594">'+esc(fmt(min,2))+'</text><text x="'+zero+'" y="69" text-anchor="middle" font-size="9" fill="#758594">0</text><text x="652" y="69" text-anchor="end" font-size="9" fill="#758594">'+esc(fmt(max,2))+'</text><text x="340" y="12" text-anchor="middle" font-size="10" fill="#657789">'+esc(label)+' · p='+esc(fmt(p,4))+'</text></svg>';
+}
+function v32RenderRegression(){
+ if(!DATA)return;
+ const rows=tableRows('regression_hac');
+ const select=$('regressionVariable');
+ if(!select.options.length){
+  rows.forEach(r=>select.add(new Option(V32_LABELS[r.Variavel]||r.Variavel,r.Variavel)));
+ }
+ const row=rows.find(r=>r.Variavel===select.value)||rows[0];
+ if(!row){$('regressionLevelChart').innerHTML='<div class="empty">Resultados HAC não encontrados.</div>';return;}
+ const p1=Number(row.Nivel_pos2023_pvalor_HAC),p2=Number(row.Mudanca_inclinacao_pvalor_HAC);
+ $('regressionLevelChart').innerHTML='<div class="coefficient-card"><div class="coeff-head"><strong>'+esc(V32_LABELS[row.Variavel]||row.Variavel)+'</strong><span class="'+(p1<.05?'pill-sig':'pill-ns')+'">'+(p1<.05?'p < 0,05':'p ≥ 0,05')+'</span></div><div class="coeff-value">Efeito de nível: '+fmt(row.Nivel_pos2023,4)+'</div>'+v32CoefficientSvg(row.Nivel_pos2023,row.Nivel_pos2023_IC95_inf,row.Nivel_pos2023_IC95_sup,'IC 95% HAC',p1)+'</div>';
+ $('regressionSlopeChart').innerHTML='<div class="coefficient-card"><div class="coeff-head"><strong>'+esc(V32_LABELS[row.Variavel]||row.Variavel)+'</strong><span class="'+(p2<.05?'pill-sig':'pill-ns')+'">'+(p2<.05?'p < 0,05':'p ≥ 0,05')+'</span></div><div class="coeff-value">Mudança de inclinação: '+fmt(row.Mudanca_inclinacao_pos2023_mes,6)+' por mês</div>'+v32CoefficientSvg(row.Mudanca_inclinacao_pos2023_mes,null,null,'Coeficiente mensal (sem IC informado)',p2)+'</div>';
+ const summaries=rows.map(r=>({Variavel:V32_LABELS[r.Variavel]||r.Variavel,N:r.N,Nivel_pos2023:r.Nivel_pos2023,p_nivel:r.Nivel_pos2023_pvalor_HAC,Mudanca_inclinacao_mes:r.Mudanca_inclinacao_pos2023_mes,p_inclinacao:r.Mudanca_inclinacao_pvalor_HAC}));
+ renderTable('regressionResultTable',summaries,['Variavel','N','Nivel_pos2023','p_nivel','Mudanca_inclinacao_mes','p_inclinacao'],{Variavel:'Variável',N:'N',Nivel_pos2023:'Mudança de nível',p_nivel:'p (nível)',Mudanca_inclinacao_mes:'Inclinação/mês',p_inclinacao:'p (inclinação)'});
+}
+function v32ModelChart(hostId,coef,lo,hi,rows,title){
+ const host=$(hostId);if(!host)return;
+ const vals=rows.map(r=>[r[coef],r[lo],r[hi]].map(Number)).flat().filter(Number.isFinite);
+ if(!vals.length){host.innerHTML='<div class="empty">Resultados de comparação de modelos não disponíveis.</div>';return;}
+ let min=Math.min(0,...vals),max=Math.max(0,...vals);const pad=(max-min||1)*.18;min-=pad;max+=pad;
+ const x=v=>170+(v-min)/(max-min)*500,zero=x(0);
+ host.innerHTML=rows.map(r=>{
+  const v=Number(r[coef]),l=Number(r[lo]),h=Number(r[hi]);
+  return '<div class="coefficient-card"><div class="coeff-head"><strong>'+esc(r.Modelo)+'</strong><span class="'+(r[coef.replace('Nivel_pos2023','Nivel_pos2023').replace('Mudanca_inclinacao_mes','Mudanca_inclinacao')+'_significativo_5pct']?'pill-sig':'pill-ns')+'">'+esc(fmt(v,4))+'</span></div><svg class="coeff-svg" viewBox="0 0 690 54"><line x1="170" y1="24" x2="670" y2="24" stroke="#e1e8ed"/><line x1="'+zero+'" y1="6" x2="'+zero+'" y2="43" stroke="#6b7d8b" stroke-dasharray="4 3"/><line x1="'+x(l)+'" y1="24" x2="'+x(h)+'" y2="24" stroke="#477eaa" stroke-width="4" stroke-linecap="round"/><circle cx="'+x(v)+'" cy="24" r="6" fill="#24815f" stroke="#fff" stroke-width="2"/><text x="170" y="51" font-size="9" fill="#758594">'+fmt(min,2)+'</text><text x="670" y="51" text-anchor="end" font-size="9" fill="#758594">'+fmt(max,2)+'</text></svg><div class="small">IC 95%: '+fmt(l,4)+' a '+fmt(h,4)+' · p HAC: '+fmt(r[coef==='Nivel_pos2023'?'Nivel_pos2023_pvalor_HAC':'Mudanca_inclinacao_pvalor_HAC'],4)+'</div></div>';
+ }).join('');
+}
+function v32RenderModels(){
+ const rows=tableRows('model_comparison');if(!rows.length)return;
+ v32ModelChart('modelLevelChart','Nivel_pos2023','Nivel_pos2023_IC95_inf','Nivel_pos2023_IC95_sup',rows);
+ v32ModelChart('modelSlopeChart','Mudanca_inclinacao_mes','Mudanca_inclinacao_IC95_inf','Mudanca_inclinacao_IC95_sup',rows);
+ const tab=rows.map(r=>({Modelo:r.Modelo,N:r.N,Nivel_pos2023:r.Nivel_pos2023,IC_nivel:r.Nivel_pos2023_IC95_inf+' a '+r.Nivel_pos2023_IC95_sup,p_nivel:r.Nivel_pos2023_pvalor_HAC,Mudanca_inclinacao_mes:r.Mudanca_inclinacao_mes,IC_inclinacao:r.Mudanca_inclinacao_IC95_inf+' a '+r.Mudanca_inclinacao_IC95_sup,p_inclinacao:r.Mudanca_inclinacao_pvalor_HAC}));
+ renderTable('modelComparisonTable',tab,['Modelo','N','Nivel_pos2023','IC_nivel','p_nivel','Mudanca_inclinacao_mes','IC_inclinacao','p_inclinacao'],{Modelo:'Modelo',N:'N meses',Nivel_pos2023:'Nível pós-2023',IC_nivel:'IC 95% nível',p_nivel:'p (nível)',Mudanca_inclinacao_mes:'Inclinação/mês',IC_inclinacao:'IC 95% inclinação',p_inclinacao:'p (inclinação)'});
+}
+const v32OriginalRenderAll=renderAll;
+renderAll=function(){
+ v32OriginalRenderAll();
+ if(DATA){v32RenderFocus();v32RenderHeatmaps();v32RenderPeriod();v32RenderRegression();v32RenderModels();}
+};
+const v32OriginalSeriesFromMonthly=seriesFromMonthly;
+seriesFromMonthly=function(col,label,color,rows=monthly()){
+ const filtered=v32FilteredRows(rows);
+ return {label,color,points:filtered.map(r=>({date:dateFor(r),value:valueFor(r,col)})).filter(p=>!isNaN(p.date.getTime()))};
+};
+const v32OriginalRenderKPIs=renderKPIs;
+renderKPIs=function(){
+ const rows=v32FilteredRows(monthly());
+ const cards=[
+  ['Tarifa nominal média','Tarifa_total_media_distribuidoras','R$/MWh'],
+  ['Tarifa real média','Tarifa_total_real_base2020','R$/MWh · preços de 2020'],
+  ['Consumo EPE mais recente','EPE_Consumo_residencial_MWh','MWh/mês'],
+  ['Meses no intervalo',null,'período filtrado']
+ ];
+ $('kpis').innerHTML=cards.map((c,i)=>{
+  const vals=i===2?null:rows.map(r=>valueFor(r,c[1])).filter(v=>v!==null);
+  const value=i===3?String(rows.length):i===2?fmt([...rows].reverse().map(r=>valueFor(r,c[1])).find(v=>v!==null),0):fmt(vals.length?vals.reduce((a,b)=>a+b,0)/vals.length:null,2);
+  return '<div class="card"><span class="kpi-accent">'+['⌁','↗','⚡','▦'][i]+'</span><div class="kpi-label">'+c[0]+'</div><div class="kpi-value">'+value+'</div><div class="kpi-foot">'+(i===2?'Última observação disponível no intervalo':i===3?'Meses no intervalo selecionado':'Média no intervalo selecionado · '+c[2])+'</div></div>';
+ }).join('');
+ $('kpis').hidden=false;$('overviewEmpty').hidden=true;
+};
+
+v32InitFilters();
 autoLoadPublishedData();
 document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('active',x===b));document.querySelectorAll('.section').forEach(x=>x.classList.toggle('active',x.id===b.dataset.tab));}));
 </script>
