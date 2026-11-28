@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Projeto Eletrobras | Dashboard 2017–2025 — GitHub Pages v34</title>
+<title>Projeto Eletrobras | Dashboard 2017–2025 — GitHub Pages v35</title>
 <style>
 :root{--bg:#f3f6f8;--navy:#10283f;--navy2:#1e4960;--green:#24815f;--green-soft:#e3f2eb;--ink:#17283a;--muted:#657789;--line:#e1e8ed;--white:#fff;--orange:#c98235;--red:#b95353;--blue:#4679a6;--shadow:0 8px 24px rgba(16,40,63,.065)}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,Segoe UI,Arial,sans-serif}
@@ -94,6 +94,16 @@ main{max-width:1480px;margin:0 auto;padding:22px}.loader{background:#fff;border:
     <div id="overviewEmpty" class="empty-state"><b>O dashboard ainda não recebeu a base de dados.</b><br>Isso não é erro dos gráficos: o HTML é a interface e os dados reais ficam no seu Google Drive.<br><br>1. Execute o notebook v28 até a célula 76.<br>2. Rode o exportador v30 no mesmo Colab.<br>3. Selecione aqui o JSON baixado pelo Colab.<br><br>Depois do carregamento, os indicadores, gráficos e tabelas serão preenchidos automaticamente.</div>
     <div id="kpis" class="grid kpis" hidden></div>
     <div class="chart-card focus-card"><h3 class="chart-title">Indicador selecionado</h3><p class="chart-sub">O gráfico acompanha o indicador escolhido no filtro superior e respeita o intervalo de anos selecionado.</p><div id="focusIndicatorChart" class="chart-wrap"></div></div>
+    <div class="chart-card">
+      <h3 class="chart-title">Mapas de calor — Pearson e Spearman</h3>
+      <p class="chart-sub">Matrizes de correlação dos indicadores do projeto. A amostra pode ser alterada na aba “Robustez e correlações”.</p>
+      <div id="heatmapsOverview" class="heatmaps"></div>
+    </div>
+    <div class="chart-card">
+      <h3 class="chart-title">Boxplot — distribuição dos indicadores por fase</h3>
+      <p class="chart-sub">2017–2021, 2022 e 2023–2025. Mediana, quartis, bigodes e observações atípicas. O seletor do boxplot está na aba “Boxplots”.</p>
+      <div id="boxplotChartOverview" class="boxplot-wrap"></div>
+    </div>
     <div class="grid two">
       <div class="chart-card"><h3 class="chart-title">Tarifa residencial — nominal e real</h3><p class="chart-sub">Média entre distribuidoras. Tarifa homologada não equivale à conta final.</p><div id="overviewTariff" class="chart-wrap"></div></div>
       <div class="chart-card"><h3 class="chart-title">Consumo residencial EPE</h3><p class="chart-sub">Série nacional conforme a geografia e o tipo de consumidor validados no ETL.</p><div id="overviewEpe" class="chart-wrap"></div></div>
@@ -375,8 +385,9 @@ function v32RenderHeatmaps(){
  const key=$('corrSample').value;
  const rows=tableRows(key);
  const title=key==='correlations_levels'?'Em níveis':key==='correlations_differences'?'Em primeiras diferenças':'Em variações interanuais (YoY)';
- if(!rows.length){$('heatmaps').innerHTML='<div class="empty-state">A matriz não está disponível no JSON.</div>';return;}
- $('heatmaps').innerHTML=v32HeatHtml(rows,'Pearson','Pearson — '+title)+v32HeatHtml(rows,'Spearman','Spearman — '+title);
+ if(!rows.length){const msg='<div class="empty-state">A matriz não está disponível no JSON.</div>';$('heatmaps').innerHTML=msg;if($('heatmapsOverview'))$('heatmapsOverview').innerHTML=msg;return;}
+ const html=v32HeatHtml(rows,'Pearson','Pearson — '+title)+v32HeatHtml(rows,'Spearman','Spearman — '+title);
+ $('heatmaps').innerHTML=html;if($('heatmapsOverview'))$('heatmapsOverview').innerHTML=html;
 }
 const V32_PERIODS=['Pré-marco (2017–2021)','Transição (2022)','Pós-marco (2023–2025)'];
 const V32_METRICS={
@@ -451,7 +462,7 @@ function v33RenderBoxplot(){
  if(!DATA)return;const host=$('boxplotChart');if(!host)return;const col=$('boxplotMetric').value,[ya,yb]=v32Years();
  const groups=[{name:'Pré-marco',years:'2017–2021',key:'Pré-marco (2017–2021)',color:'#24815f'},{name:'Transição',years:'2022',key:'Transição (2022)',color:'#c98235'},{name:'Pós-marco',years:'2023–2025',key:'Pós-marco (2023–2025)',color:'#477eaa'}];
  const stats=groups.map(g=>{const vals=monthly().filter(r=>Number(r.Ano)>=ya&&Number(r.Ano)<=yb&&r.Periodo_analitico===g.key).map(r=>valueFor(r,col)).filter(v=>v!==null).sort((a,b)=>a-b);if(!vals.length)return {...g,values:[],n:0};const q1=v33Quantile(vals,.25),med=v33Quantile(vals,.5),q3=v33Quantile(vals,.75),iqr=q3-q1,lf=q1-1.5*iqr,hf=q3+1.5*iqr,inside=vals.filter(v=>v>=lf&&v<=hf);return {...g,values:vals,n:vals.length,q1,med,q3,low:Math.min(...inside),high:Math.max(...inside),outliers:vals.filter(v=>v<lf||v>hf)};});
- const all=stats.flatMap(g=>g.values);if(!all.length){host.innerHTML='<div class="empty">Não há observações válidas para este indicador no intervalo selecionado.</div>';return;}
+ const all=stats.flatMap(g=>g.values);if(!all.length){const msg='<div class="empty">Não há observações válidas para este indicador no intervalo selecionado.</div>';host.innerHTML=msg;if($('boxplotChartOverview'))$('boxplotChartOverview').innerHTML=msg;return;}
  let min=Math.min(...all),max=Math.max(...all);if(min===max){min-=Math.abs(min||1)*.1;max+=Math.abs(max||1)*.1;}else{const pad=(max-min)*.12;min-=pad;max+=pad;}
  const W=850,H=340,L=78,R=28,T=24,B=72,ph=H-T-B,xs=[205,425,645],y=v=>T+(max-v)/(max-min)*ph;let svg=['<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="Boxplot por fase analítica">'];
  for(let i=0;i<=5;i++){const v=min+(max-min)*i/5,yy=y(v);svg.push('<line x1="'+L+'" y1="'+yy+'" x2="'+(W-R)+'" y2="'+yy+'" stroke="#e7edf1"/><text x="'+(L-10)+'" y="'+(yy+4)+'" text-anchor="end" font-size="10" fill="#758594">'+esc(fmt(v,2))+'</text>');}
@@ -459,7 +470,7 @@ function v33RenderBoxplot(){
  svg.push('<line x1="'+x+'" y1="'+y(g.high)+'" x2="'+x+'" y2="'+y(g.low)+'" stroke="'+g.color+'" stroke-width="2"/><line x1="'+(x-19)+'" y1="'+y(g.high)+'" x2="'+(x+19)+'" y2="'+y(g.high)+'" stroke="'+g.color+'" stroke-width="2"/><line x1="'+(x-19)+'" y1="'+y(g.low)+'" x2="'+(x+19)+'" y2="'+y(g.low)+'" stroke="'+g.color+'" stroke-width="2"/><rect x="'+(x-bw/2)+'" y="'+top+'" width="'+bw+'" height="'+Math.max(1,bottom-top)+'" fill="'+g.color+'" fill-opacity=".18" stroke="'+g.color+'" stroke-width="2"/><line x1="'+(x-bw/2)+'" y1="'+med+'" x2="'+(x+bw/2)+'" y2="'+med+'" stroke="#173b54" stroke-width="3"/><text x="'+x+'" y="'+Math.max(T+10,top-8)+'" text-anchor="middle" font-size="10" font-weight="700" fill="#33495b">Med. '+esc(fmt(g.med,2))+'</text>');
  g.outliers.forEach((v,j)=>{const jitter=((j%7)-3)*5;svg.push('<circle cx="'+(x+jitter)+'" cy="'+y(v)+'" r="3.4" fill="#fff" stroke="'+g.color+'" stroke-width="1.5"><title>Observação atípica: '+esc(fmt(v,3))+'</title></circle>');});
  svg.push('<text x="'+x+'" y="'+(H-39)+'" text-anchor="middle" font-size="11" fill="#42576a">'+g.name+'</text><text x="'+x+'" y="'+(H-23)+'" text-anchor="middle" font-size="10" fill="#758594">'+g.years+'</text><text x="'+x+'" y="'+(H-8)+'" text-anchor="middle" font-size="9" fill="#758594">N = '+g.n+' · atípicos = '+g.outliers.length+'</text>');});
- svg.push('</svg>');host.innerHTML=svg.join('');
+ svg.push('</svg>');const html=svg.join('');host.innerHTML=html;if($('boxplotChartOverview'))$('boxplotChartOverview').innerHTML=html;
 }
 const v32OriginalRenderAll=renderAll;
 renderAll=function(){
