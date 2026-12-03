@@ -54,6 +54,12 @@ Foi desenvolvido um dashboard interativo publicado no GitHub Pages. O painel con
 **Dashboard:** https://kupp89.github.io/dashboard-eletrobras/?versao=36  
 **Repositório:** https://github.com/kupp89/dashboard-eletrobras
 
+## Materiais complementares
+
+- **Notebook Google Colab:** [Acessar o notebook](https://colab.research.google.com/drive/1PS2czuC2KntPG3-Ho_kUDOcRgNG2ZWCY)
+- **Vídeo de apresentação:** [Assistir no YouTube](https://www.youtube.com/watch?v=lOy0CJxhVow)
+- **Dashboard interativo:** https://kupp89.github.io/dashboard-eletrobras/?versao=36
+
 ## Limitações e cuidados de interpretação
 
 Os resultados são descritivos e associativos; o estudo não identifica causalidade entre a privatização e as variações observadas. TUSD e TE não correspondem à conta final do consumidor. As médias tarifárias não são necessariamente ponderadas pelo número de unidades consumidoras. A série da EPE representa consumo residencial Cativo e não inclui automaticamente o mercado Livre. DEC e FEC são indicadores das distribuidoras e não medem diretamente a qualidade dos ativos de geração e transmissão da Eletrobras.
