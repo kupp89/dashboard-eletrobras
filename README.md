@@ -19,7 +19,8 @@ O estudo integra dados da ANEEL, EPE e IBGE e examina tarifas de aplicação (TU
 
 1. **[Apresentação do projeto](docs/apresentacao-do-projeto.md)** — contexto, problema de pesquisa, objetivos, escopo e fontes.
 2. **[Relatório ETL](docs/relatorio-etl.md)** — extração, transformação, validação, enriquecimento, consolidação e dicionário de dados.
-3. **[Relatório EDA, análises diagnósticas e prescrições](docs/relatorio-eda-prescricoes.md)** — estatística descritiva, padrões, correlações, regressões segmentadas, situação da etapa preditiva e recomendações.
+3. **[Relatório EDA, análises diagnósticas e prescrições](docs/relatorio-eda-prescricoes.md)** — estatística descritiva, padrões, correlações, regressões segmentadas e recomendações.
+4. **[Relatório final consolidado](docs/relatorio-final-consolidado.md)** — versão de leitura completa do relatório, com tabelas e apêndices.
 
 ## Estrutura técnica
 
