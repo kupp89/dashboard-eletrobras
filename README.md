@@ -1,6 +1,6 @@
 # Projeto A3 — Consequências da privatização da Eletrobras para o consumidor
 
-Projeto da Unidade Curricular **Análise de Dados e Big Data**, desenvolvido para descrever a evolução de indicadores públicos do setor elétrico brasileiro entre janeiro de 2017 e dezembro de 2025.
+Projeto da Unidade Curricular **Análise de Dados e Big Data**, com local de apresentação em **Salvador – Bahia**, desenvolvido para descrever a evolução de indicadores públicos do setor elétrico brasileiro entre janeiro de 2017 e dezembro de 2025.
 
 O estudo integra dados da ANEEL, EPE e IBGE e examina tarifas de aplicação (TUSD e TE), inflação, consumo residencial Cativo e indicadores de continuidade (DEC e FEC). A análise compara 2017–2021, trata 2022 como período de transição e observa 2023–2025 como fase posterior.
 
