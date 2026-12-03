@@ -64,4 +64,3 @@ Foi desenvolvido um dashboard interativo publicado no GitHub Pages. O painel con
 
 Os resultados são descritivos e associativos; o estudo não identifica causalidade entre a privatização e as variações observadas. TUSD e TE não correspondem à conta final do consumidor. As médias tarifárias não são necessariamente ponderadas pelo número de unidades consumidoras. A série da EPE representa consumo residencial Cativo e não inclui automaticamente o mercado Livre. DEC e FEC são indicadores das distribuidoras e não medem diretamente a qualidade dos ativos de geração e transmissão da Eletrobras.
 
-A etapa de análise preditiva não foi desenvolvida no escopo atual: não foram produzidas previsões futuras nem modelos treinados e avaliados com amostras de validação.
