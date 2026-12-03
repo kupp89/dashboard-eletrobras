@@ -25,6 +25,8 @@ O estudo integra dados da ANEEL, EPE e IBGE e examina tarifas de aplicação (TU
 - **data/dashboard_eletrobras_dados_2017_2025.json:** arquivo JSON utilizado pelo dashboard.
 - **docs/:** documentação textual do projeto.
 
+O arquivo JSON da pasta data fica acessível publicamente junto com o repositório. Antes de substituí-lo, revise o conteúdo e não publique dados pessoais, credenciais ou arquivos brutos desnecessários.
+
 ## Indicadores e metodologia
 
 O calendário integrado possui 108 meses. A base mensal contém 54 variáveis e o JSON do painel reúne 19 tabelas analíticas. Foram realizadas validações de cobertura e consistência, estatística descritiva, correlações de Pearson e Spearman e regressões segmentadas com erros-padrão robustos HAC/Newey–West.
