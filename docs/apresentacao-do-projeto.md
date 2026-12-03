@@ -5,6 +5,7 @@
 **Projeto A3 — Unidade Curricular:** Análise de Dados e Big Data  
 **Curso/área:** Tecnologia da Informação  
 **Abrangência:** Brasil  
+**Local de apresentação:** Salvador – Bahia  
 **Período analisado:** janeiro de 2017 a dezembro de 2025
 
 ## Contextualização
